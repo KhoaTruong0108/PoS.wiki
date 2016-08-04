@@ -1,1 +1,6 @@
-Welcome to the PoS wiki!
+**Technologies**
+* C#
+* Entity Framework
+* SQL
+* AutoMapper
+* AutoFact
